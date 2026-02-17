@@ -1,0 +1,62 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-17T04:14:28.768Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 2,
+    "implemented": 2,
+    "items": [
+      {
+        "id": "REQ-6",
+        "summary": "Add the required generated images to the frontend as static assets under `frontend/public/assets/generated` using the exact filenames referenced by the UI: `party-logo.dim_512x512.png`, `hero-banner.dim_1600x900.png`, and `values-icons-set.dim_256x256.png`.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/public/assets/generated/party-logo.dim_512x512.png",
+          "frontend/public/assets/generated/hero-banner.dim_1600x900.png",
+          "frontend/public/assets/generated/values-icons-set.dim_256x256.png"
+        ],
+        "matchedFiles": [
+          "frontend/public/assets/generated/party-logo.dim_512x512.png",
+          "frontend/public/assets/generated/hero-banner.dim_1600x900.png",
+          "frontend/public/assets/generated/values-icons-set.dim_256x256.png"
+        ]
+      },
+      {
+        "id": "REQ-7",
+        "summary": "Update the Vision & Values section to use the generated values icon artwork from `values-icons-set.dim_256x256.png` (a 4-icon set for shield, handshake, equality symbol, and rights/scroll) instead of the current Lucide icon components.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/ValuesIcon.tsx",
+          "frontend/src/components/sections/VisionValuesSection.tsx",
+          "frontend/src/index.css"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/ValuesIcon.tsx",
+          "frontend/src/components/sections/VisionValuesSection.tsx",
+          "frontend/src/index.css"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/public/assets/generated/hero-banner.dim_1600x900.png",
+    "frontend/public/assets/generated/party-logo.dim_512x512.png",
+    "frontend/public/assets/generated/values-icons-set.dim_256x256.png",
+    "frontend/src/components/ValuesIcon.tsx",
+    "frontend/src/components/sections/VisionValuesSection.tsx",
+    "frontend/src/index.css",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

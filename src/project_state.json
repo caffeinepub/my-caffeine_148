@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Build a website for the political party \"भारत पुनर्विकास पार्टी\" with the slogan \"सुरक्षा, सम्मान समानता एवं अधिकार - अंतिम व्यक्ति का विकास\".",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Political party logo mark, flat vector-style, saffron/green/neutral palette (party-logo.dim_512x512.png)\n- Hero banner background illustration featuring civic development and inclusive community symbolism, warm neutral palette (hero-banner.dim_1600x900.png)\n- Set of 4 simple flat icons matching the site style (shield, handshake, equality symbol, rights/scroll) (values-icons-set.dim_256x256.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-political-party-website-for-the-party-name-and-include-the-party-tagline-translated-into-english-as-security-dignity-equality-rights-development-of-the-last-person",
+      "title": "Create a responsive political party website for the party name “भारत पुनर्विकास पार्टी” and include the party tagline translated into English as: “Security, Dignity, Equality & Rights — Development of the Last Person”.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-clear-site-structure-with-navigation-and-sections-pages-commonly-needed-for-a-political-party-website-home-about-vision-values-manifesto-key-points-leadership-team-placeholder-entries-updates-news-static-list-initially-and-contact-join",
+      "title": "Implement a clear site structure with navigation and sections/pages commonly needed for a political party website: Home, About, Vision & Values, Manifesto (key points), Leadership/Team (placeholder entries), Updates/News (static list initially), and Contact/Join.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-join-form-that-submits-to-the-internet-computer-backend-canister-and-stores-submissions-with-created-timestamp-so-the-form-works-without-any-external-email-saas-integrations",
+      "title": "Add a Contact/Join form that submits to the Internet Computer backend canister and stores submissions (with created timestamp) so the form works without any external email/SaaS integrations.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-one-coherent-distinctive-visual-theme-colors-typography-spacing-section-layout-buttons-that-fits-a-serious-civic-political-organization-and-enforce-it-consistently-across-all-pages-sections-avoid-blue-purple-as-primary-palette",
+      "title": "Apply one coherent, distinctive visual theme (colors, typography, spacing, section layout, buttons) that fits a serious civic/political organization, and enforce it consistently across all pages/sections (avoid blue/purple as primary palette).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-required-generated-images-to-the-frontend-as-static-assets-under-frontend-public-assets-generated-and-use-them-in-the-ui-logo-in-header-footer-hero-image-in-the-home-hero-area-icons-in-the-vision-values-section",
+      "title": "Add the required generated images to the frontend as static assets under frontend/public/assets/generated and use them in the UI (logo in header/footer; hero image in the home hero area; icons in the Vision & Values section).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-required-generated-images-to-the-frontend-as-static-assets-under-frontend-public-assets-generated-using-the-exact-filenames-referenced-by-the-ui-party-logo-dim-512x512-png-hero-banner-dim-1600x900-png-and-values-icons-set-dim-256x256-png",
+      "title": "Add the required generated images to the frontend as static assets under `frontend/public/assets/generated` using the exact filenames referenced by the UI: `party-logo.dim_512x512.png`, `hero-banner.dim_1600x900.png`, and `values-icons-set.dim_256x256.png`.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-vision-values-section-to-use-the-generated-values-icon-artwork-from-values-icons-set-dim-256x256-png-a-4-icon-set-for-shield-handshake-equality-symbol-and-rights-scroll-instead-of-the-current-lucide-icon-components",
+      "title": "Update the Vision & Values section to use the generated values icon artwork from `values-icons-set.dim_256x256.png` (a 4-icon set for shield, handshake, equality symbol, and rights/scroll) instead of the current Lucide icon components.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a website for the political party भारत पुनर्विकास पार्टी (including the stated slogan/tagline).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "भारत पुनर्विकास पार्टी",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

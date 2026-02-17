@@ -1,0 +1,43 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-add-the-required-generated-images-to-the-frontend-as-static-assets-under-frontend-public-assets-generated-using-the-exact-filenames-referenced-by-the-ui-party-logo-dim-512x512-png-hero-banner-dim-1600x900-png-and-values-icons-set-dim-256x256-png",
+      "featureTitle": "Add the required generated images to the frontend as static assets under `frontend/public/assets/generated` using the exact filenames referenced by the UI: `party-logo.dim_512x512.png`, `hero-banner.dim_1600x900.png`, and `values-icons-set.dim_256x256.png`.",
+      "files": [],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-vision-values-section-to-use-the-generated-values-icon-artwork-from-values-icons-set-dim-256x256-png-a-4-icon-set-for-shield-handshake-equality-symbol-and-rights-scroll-instead-of-the-current-lucide-icon-components",
+      "featureTitle": "Update the Vision & Values section to use the generated values icon artwork from `values-icons-set.dim_256x256.png` (a 4-icon set for shield, handshake, equality symbol, and rights/scroll) instead of the current Lucide icon components.",
+      "files": [
+        "frontend/src/components/ValuesIcon.tsx",
+        "frontend/src/components/sections/VisionValuesSection.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

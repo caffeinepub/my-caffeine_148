@@ -1,0 +1,61 @@
+{
+  "kind": "build_request",
+  "title": "Add party logo, hero banner, and values icons images",
+  "projectName": "भारत पुनर्विकास पार्टी",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "Add the required generated images to the frontend as static assets under `frontend/public/assets/generated` using the exact filenames referenced by the UI: `party-logo.dim_512x512.png`, `hero-banner.dim_1600x900.png`, and `values-icons-set.dim_256x256.png`.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages-3"
+        ],
+        "quotes": [
+          "Yes"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The following files exist in `frontend/public/assets/generated/`: `party-logo.dim_512x512.png`, `hero-banner.dim_1600x900.png`, and `values-icons-set.dim_256x256.png`.",
+        "The Home hero background image renders (no broken image) and visually fills the hero area.",
+        "The party logo renders in both header and footer (no broken image)."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Update the Vision & Values section to use the generated values icon artwork from `values-icons-set.dim_256x256.png` (a 4-icon set for shield, handshake, equality symbol, and rights/scroll) instead of the current Lucide icon components.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "recent-messages-3"
+        ],
+        "quotes": [
+          "Yes"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The Vision & Values cards display the four custom icons derived from `values-icons-set.dim_256x256.png` (shield, handshake, equality, rights/scroll) instead of Lucide icons.",
+        "Icons remain crisp and correctly aligned at common breakpoints (mobile, tablet, desktop).",
+        "No console errors or 404s related to `/assets/generated/values-icons-set.dim_256x256.png`."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not edit files in `frontend/src/components/ui` (compose them instead).",
+    "Do not modify immutable hook/bootstrap files: `frontend/src/hooks/useInternetIdentity.ts`, `frontend/src/hooks/useInternetIdentity.tsx`, `frontend/src/hooks/useActor.ts`, `frontend/src/main.tsx`.",
+    "Keep all user-facing text in English."
+  ],
+  "nonGoals": [
+    "Adding third-party image hosting, CMS, or external storage for assets.",
+    "Changing the site structure, navigation sections, or contact form behavior."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Political party logo mark, flat vector-style, saffron/green/neutral palette (party-logo.dim_512x512.png)",
+      "Hero banner background illustration featuring civic development and inclusive community symbolism, warm neutral palette (hero-banner.dim_1600x900.png)",
+      "Set of 4 simple flat icons matching the site style (shield, handshake, equality symbol, rights/scroll) (values-icons-set.dim_256x256.png)"
+    ],
+    "edits": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "frontend/src/index.css": "Global styles with OKLCH color system and added component layer utilities for crisp values icon sprite rendering across all breakpoints.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom fonts (Poppins for display, Inter for body), custom shadows, and animation keyframes aligned with the saffron/green color palette.",
+  "frontend/src/App.tsx": "Main application component that composes all sections (Hero, About, Vision, Manifesto, Leadership, Updates, Contact) with smooth scroll behavior and toast notifications.",
+  "frontend/src/components/SiteHeader.tsx": "Responsive header with party logo, name in Devanagari script, and navigation menu that scrolls to sections; includes mobile sheet menu for small screens.",
+  "frontend/src/components/SiteFooter.tsx": "Footer with party branding, social media links, navigation shortcuts, and required Caffeine.ai attribution with UTM tracking.",
+  "frontend/src/components/sections/HeroSection.tsx": "Hero section featuring the party name in Devanagari, English tagline, hero banner background image, and primary CTAs to manifesto and contact sections.",
+  "frontend/src/components/sections/AboutSection.tsx": "About section explaining the party's mission, commitment, and approach with three highlighted cards and descriptive content.",
+  "frontend/src/components/sections/VisionValuesSection.tsx": "Vision and values section displaying four core pillars with custom icons from the generated sprite sheet instead of Lucide icons, maintaining responsive layout and centered alignment.",
+  "frontend/src/components/sections/ManifestoSection.tsx": "Manifesto section presenting eight key policy areas in a grid layout with checkmark icons and detailed descriptions.",
+  "frontend/src/components/sections/LeadershipSection.tsx": "Leadership section showcasing six team members with avatar placeholders, roles, and biographical information in a responsive grid.",
+  "frontend/src/components/sections/UpdatesSection.tsx": "Updates/news section displaying five recent announcements with dates, categories, titles, and summaries in card format.",
+  "frontend/src/components/sections/ContactJoinSection.tsx": "Contact form section with validation, contact information sidebar, and backend integration for submitting inquiries with success/error handling.",
+  "frontend/src/hooks/useSubmitContact.ts": "React Query mutation hook for submitting contact form data to the backend canister's submitContactEntry method.",
+  "frontend/src/components/ValuesIcon.tsx": "Presentational component that renders one of four custom icons (shield, handshake, equality, rights) by positioning within the values-icons-set sprite sheet with accessible alt text and consistent sizing."
+}

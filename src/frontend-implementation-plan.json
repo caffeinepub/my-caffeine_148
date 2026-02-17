@@ -1,0 +1,59 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add generated party images (logo, hero banner, values icons) and wire into UI",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Add generated party logo, hero banner, and values icon set to `frontend/public/assets/generated` and ensure they render in hero, header, and footer.",
+      "acceptanceCriteria": [
+        "The following files exist in `frontend/public/assets/generated/`: `party-logo.dim_512x512.png`, `hero-banner.dim_1600x900.png`, and `values-icons-set.dim_256x256.png`.",
+        "The Home hero background image renders (no broken image) and visually fills the hero area.",
+        "The party logo renders in both header and footer (no broken image)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/party-logo.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated party logo static asset at exactly this path/filename so existing header/footer image references resolve (no 404)."
+        },
+        {
+          "path": "frontend/public/assets/generated/hero-banner.dim_1600x900.png",
+          "operation": "create",
+          "description": "Add the generated hero banner static asset at exactly this path/filename so the Home hero background image resolves (no 404) and can fill the hero area."
+        },
+        {
+          "path": "frontend/public/assets/generated/values-icons-set.dim_256x256.png",
+          "operation": "create",
+          "description": "Add the generated values icon set static asset at exactly this path/filename so the Vision & Values icons can be sourced from it (no 404)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Replace Lucide icons in the Vision & Values section with the four custom icons from `values-icons-set.dim_256x256.png` and keep them crisp/aligned across breakpoints.",
+      "acceptanceCriteria": [
+        "The Vision & Values cards display the four custom icons derived from `values-icons-set.dim_256x256.png` (shield, handshake, equality, rights/scroll) instead of Lucide icons.",
+        "Icons remain crisp and correctly aligned at common breakpoints (mobile, tablet, desktop).",
+        "No console errors or 404s related to `/assets/generated/values-icons-set.dim_256x256.png`."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ValuesIcon.tsx",
+          "operation": "create",
+          "description": "Create a small presentational component that renders one of the four icons (shield/handshake/equality/rights) by cropping/positioning within `frontend/public/assets/generated/values-icons-set.dim_256x256.png`, using accessible alt text and consistent sizing for alignment."
+        },
+        {
+          "path": "frontend/src/components/sections/VisionValuesSection.tsx",
+          "operation": "modify",
+          "description": "Remove Lucide icon usage and render the four value-card icons via the new `ValuesIcon` component backed by `/assets/generated/values-icons-set.dim_256x256.png`, ensuring layout remains centered and responsive."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add minimal global styling support (e.g., a utility/class for icon sprite rendering and sizing) to help the custom icons stay crisp and aligned across breakpoints without changing user-facing text."
+        }
+      ]
+    }
+  ]
+}

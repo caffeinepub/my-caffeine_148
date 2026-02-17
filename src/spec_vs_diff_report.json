@@ -1,0 +1,35 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-17T04:14:28.765Z",
+  "summary": "REQ-7 appears implemented via a new sprite-based ValuesIcon component and updates to VisionValuesSection to use it. REQ-6 is not evidenced in the diff summary (no generated image assets added under frontend/public/assets/generated, and no shown updates proving hero/logo images render).",
+  "missing_requirements": [
+    {
+      "id": "REQ-6",
+      "requirement": "Add the required generated images as static assets under `frontend/public/assets/generated` with exact filenames `party-logo.dim_512x512.png`, `hero-banner.dim_1600x900.png`, and `values-icons-set.dim_256x256.png`, and ensure hero background + header/footer logos render without broken images.",
+      "reason": "The diff summary does not show any files added under `frontend/public/assets/generated/` (only a TSX component and CSS changes are shown). It also does not show any modifications to HeroSection/SiteHeader/SiteFooter to reference the new logo/banner assets.",
+      "evidence": [
+        "ADDED FILES: frontend/src/components/ValuesIcon.tsx",
+        "MODIFIED FILES: frontend/src/components/sections/VisionValuesSection.tsx",
+        "MODIFIED FILES: frontend/src/index.css"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Global theme/palette changes in `frontend/src/index.css` (OKLCH variables, saffron/green palette adjustments) beyond the requested image asset addition and Vision & Values icon swap.",
+      "reason": "BuildRequest only asks to add static image assets and replace Lucide icons in the Vision & Values section; it does not request a site-wide theme or color token overhaul.",
+      "evidence": [
+        "frontend/src/index.css"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/src/components/ValuesIcon.tsx",
+    "frontend/src/components/sections/VisionValuesSection.tsx",
+    "frontend/src/index.css",
+    "project_state.json"
+  ]
+}
